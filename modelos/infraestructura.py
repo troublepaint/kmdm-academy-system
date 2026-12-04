@@ -52,7 +52,7 @@ class AulaClasificacion:
             return True
         return a.requiere_practica()
 
-    def __str__(self) -> str:
+    def __str__(self) -> str:   # [SOBRECARGA] de str()
         return self._nombre
 
 
@@ -104,7 +104,7 @@ class Aula:
     def cambiar_disponibilidad(self, d: bool) -> None:
         self._disponible = d
 
-    def __str__(self) -> str:
+    def __str__(self) -> str:   # [SOBRECARGA] de str(): "A-101 (Aula 101)"
         return f"{self._codigo} ({self._nombre})"
 
 

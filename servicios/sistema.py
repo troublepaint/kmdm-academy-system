@@ -217,6 +217,8 @@ class SistemaAcademico:
                         inicio: Optional[time] = None,
                         fin: Optional[time] = None) -> SesionClase:
         """[NUEVO] Copia una sesión existente a otro día (y opcionalmente otras horas).
+        [SOBRECARGA] por parámetros opcionales: duplicar_sesion(3, DiaSemana.MARTES) conserva
+        las horas; duplicar_sesion(3, DiaSemana.MARTES, time(10), time(12)) también las cambia.
 
         [PATRÓN: Prototype] La sesión original actúa como prototipo: se CLONA con
         clonar() y solo se cambia lo necesario, en lugar de pedir otra vez los 9

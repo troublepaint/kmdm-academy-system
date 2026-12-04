@@ -4,6 +4,9 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="mvp_fondo" parent="1" vertex="1" value="Capa de presentación — patrón MVP (Modelo-Vista-Presentador)" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;dashed=1;fillColor=#FAFBFD;strokeColor=#7A8BA8;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontStyle=1;fontSize=18;">
+          <mxGeometry x="-480" y="1500" width="2560" height="1420" as="geometry" />
+        </mxCell>
         <mxCell id="Usuario" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Usuario" vertex="1">
           <mxGeometry height="188" width="320" as="geometry" />
         </mxCell>
@@ -538,24 +541,6 @@
         <mxCell id="Sistema_m8" parent="Sistema" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ buscarDocente(id) / buscarAula / buscarSesion" vertex="1">
           <mxGeometry y="298" width="320" height="22" as="geometry" />
         </mxCell>
-        <mxCell id="Menu" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MenuConsola" vertex="1">
-          <mxGeometry x="0" y="1088" width="320" as="geometry" height="126" />
-        </mxCell>
-        <mxCell id="Menu_a0" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- sistema: SistemaAcademico" vertex="1">
-          <mxGeometry y="26" width="320" height="22" as="geometry" />
-        </mxCell>
-        <mxCell id="Menu_a1" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- almacen: Almacenamiento" vertex="1">
-          <mxGeometry y="48" width="320" height="22" as="geometry" />
-        </mxCell>
-        <mxCell id="Menu_a2" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- carpetaReportes: Path" vertex="1">
-          <mxGeometry y="70" width="320" height="22" as="geometry" />
-        </mxCell>
-        <mxCell id="Menu_s" parent="Menu" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
-          <mxGeometry y="92" width="320" height="8" as="geometry" />
-        </mxCell>
-        <mxCell id="Menu_m0" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ ejecutar(): void" vertex="1">
-          <mxGeometry y="100" width="320" height="22" as="geometry" />
-        </mxCell>
         <mxCell id="Almacenamiento" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="«interface»&lt;br&gt;Almacenamiento" vertex="1">
           <mxGeometry x="440" y="1105" width="320" as="geometry" height="88" />
         </mxCell>
@@ -597,9 +582,6 @@
         </mxCell>
         <mxCell id="AlmacenMemoria_m1" parent="AlmacenMemoria" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(): SistemaAcademico" vertex="1">
           <mxGeometry y="78" width="320" height="22" as="geometry" />
-        </mxCell>
-        <mxCell id="n_menu_sis" edge="1" parent="1" source="Menu" target="Sistema" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="n_menu_sis_n" parent="n_menu_sis" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="usa" vertex="1" connectable="0">
           <mxGeometry relative="1" as="geometry">
@@ -650,6 +632,480 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="n_mem_alm" edge="1" parent="1" source="AlmacenMemoria" target="Almacenamiento" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_leyenda" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;spacingLeft=6;" value="&lt;b&gt;Modelo&lt;/b&gt;: SistemaAcademico y las clases de arriba (no cambian).&amp;nbsp; &lt;span style='background:#DAE8FC'&gt;&amp;nbsp;Vista&amp;nbsp;&lt;/span&gt;: solo dibuja y avisa lo que hizo el usuario.&amp;nbsp; &lt;span style='background:#D5E8D4'&gt;&amp;nbsp;Presentador&amp;nbsp;&lt;/span&gt;: decide, llama al modelo y le dice a la vista qué mostrar.&amp;nbsp; &lt;span style='background:#FFF2CC'&gt;&amp;nbsp;Interfaz de vista&amp;nbsp;&lt;/span&gt;: lo único que el presentador conoce de la vista.&lt;br&gt;Relación uno a uno: cada pantalla tiene su presentador. El mismo presentador sirve a la ventana (tkinter) y a la consola." vertex="1">
+          <mxGeometry as="geometry" x="-460" y="1540" width="2500" height="44" />
+        </mxCell>
+        <mxCell id="IVista" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;" value="«interface»&lt;br&gt;IVista" vertex="1">
+          <mxGeometry as="geometry" x="640" y="1610" width="320" height="84" />
+        </mxCell>
+        <mxCell id="IVista_m0" parent="IVista" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarMensaje(texto: String): void" vertex="1">
+          <mxGeometry as="geometry" y="40" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVista_m1" parent="IVista" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarError(texto: String): void" vertex="1">
+          <mxGeometry as="geometry" y="62" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaDialogos" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;" value="«interface»&lt;br&gt;IVistaDialogos" vertex="1">
+          <mxGeometry as="geometry" x="-80" y="1760" width="320" height="128" />
+        </mxCell>
+        <mxCell id="IVistaDialogos_m0" parent="IVistaDialogos" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ avisar(texto: String): void" vertex="1">
+          <mxGeometry as="geometry" y="40" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaDialogos_m1" parent="IVistaDialogos" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ confirmar(pregunta: String): bool" vertex="1">
+          <mxGeometry as="geometry" y="62" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaDialogos_m2" parent="IVistaDialogos" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ elegir(titulo, opciones): Object" vertex="1">
+          <mxGeometry as="geometry" y="84" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaDialogos_m3" parent="IVistaDialogos" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ pedirTexto(titulo, etiqueta): String" vertex="1">
+          <mxGeometry as="geometry" y="106" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaInicio" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;" value="«interface»&lt;br&gt;IVistaInicio" vertex="1">
+          <mxGeometry as="geometry" x="1000" y="1760" width="320" height="73" />
+        </mxCell>
+        <mxCell id="IVistaInicio_m0" parent="IVistaInicio" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarResumen(saludo, detalle, totales, pendientes): void" vertex="1">
+          <mxGeometry as="geometry" y="40" width="320" height="33" />
+        </mxCell>
+        <mxCell id="IVistaEstadisticas" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;" value="«interface»&lt;br&gt;IVistaEstadisticas" vertex="1">
+          <mxGeometry as="geometry" x="1360" y="1760" width="320" height="117" />
+        </mxCell>
+        <mxCell id="IVistaEstadisticas_m0" parent="IVistaEstadisticas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarPeriodos(periodos, elegido): void" vertex="1">
+          <mxGeometry as="geometry" y="40" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaEstadisticas_m1" parent="IVistaEstadisticas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarIndicadores(textos): void" vertex="1">
+          <mxGeometry as="geometry" y="62" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaEstadisticas_m2" parent="IVistaEstadisticas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarGraficos(porEstado, porDia, porDocente, porAula): void" vertex="1">
+          <mxGeometry as="geometry" y="84" width="320" height="33" />
+        </mxCell>
+        <mxCell id="IVistaTabla" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;" value="«interface»&lt;br&gt;IVistaTabla" vertex="1">
+          <mxGeometry as="geometry" x="-440" y="1960" width="320" height="62" />
+        </mxCell>
+        <mxCell id="IVistaTabla_m0" parent="IVistaTabla" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarFilas(filas: List&amp;lt;Fila&amp;gt;): void" vertex="1">
+          <mxGeometry as="geometry" y="40" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaHorario" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;" value="«interface»&lt;br&gt;IVistaHorario" vertex="1">
+          <mxGeometry as="geometry" x="-80" y="1960" width="320" height="106" />
+        </mxCell>
+        <mxCell id="IVistaHorario_m0" parent="IVistaHorario" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarFiltros(docentes, periodos, docente, periodo, fijo): void" vertex="1">
+          <mxGeometry as="geometry" y="40" width="320" height="33" />
+        </mxCell>
+        <mxCell id="IVistaHorario_m1" parent="IVistaHorario" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ dibujarHorario(bloques: List&amp;lt;BloqueHorario&amp;gt;, horaInicio, horaFin): void" vertex="1">
+          <mxGeometry as="geometry" y="73" width="320" height="33" />
+        </mxCell>
+        <mxCell id="IVistaReportes" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;" value="«interface»&lt;br&gt;IVistaReportes" vertex="1">
+          <mxGeometry as="geometry" x="280" y="1960" width="320" height="84" />
+        </mxCell>
+        <mxCell id="IVistaReportes_m0" parent="IVistaReportes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarPeriodos(periodos, elegido): void" vertex="1">
+          <mxGeometry as="geometry" y="40" width="320" height="22" />
+        </mxCell>
+        <mxCell id="IVistaReportes_m1" parent="IVistaReportes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarReporte(texto: String): void" vertex="1">
+          <mxGeometry as="geometry" y="62" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaBase" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="VistaBase" vertex="1">
+          <mxGeometry as="geometry" x="-80" y="2160" width="320" height="188" />
+        </mxCell>
+        <mxCell id="VistaBase_a0" parent="VistaBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- ctx: Contexto" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaBase_a1" parent="VistaBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ presentador: PresentadorBase" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaBase_s" parent="VistaBase" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="70" width="320" height="8" />
+        </mxCell>
+        <mxCell id="VistaBase_m0" parent="VistaBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# crearPresentador(): PresentadorBase {abstract}" vertex="1">
+          <mxGeometry as="geometry" y="78" width="320" height="33" />
+        </mxCell>
+        <mxCell id="VistaBase_m1" parent="VistaBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# construir(): void {abstract}" vertex="1">
+          <mxGeometry as="geometry" y="111" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaBase_m2" parent="VistaBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ actualizar(): void {abstract}" vertex="1">
+          <mxGeometry as="geometry" y="133" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaBase_m3" parent="VistaBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarMensaje / mostrarError / avisar / confirmar / elegir / pedirTexto" vertex="1">
+          <mxGeometry as="geometry" y="155" width="320" height="33" />
+        </mxCell>
+        <mxCell id="VistaConTabla" parent="1" style="swimlane;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="VistaConTabla" vertex="1">
+          <mxGeometry as="geometry" x="-440" y="2160" width="320" height="78" />
+        </mxCell>
+        <mxCell id="VistaConTabla_a0" parent="VistaConTabla" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- tabla: Tabla" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaConTabla_s" parent="VistaConTabla" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="8" />
+        </mxCell>
+        <mxCell id="VistaConTabla_m0" parent="VistaConTabla" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarFilas(filas: List&amp;lt;Fila&amp;gt;): void" vertex="1">
+          <mxGeometry as="geometry" y="56" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="VentanaPrincipal" vertex="1">
+          <mxGeometry as="geometry" x="280" y="2160" width="320" height="210" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_a0" parent="VentanaPrincipal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- sistema: SistemaAcademico" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_a1" parent="VentanaPrincipal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- almacen: AlmacenamientoEscritura" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_a2" parent="VentanaPrincipal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- cuenta: Cuenta" vertex="1">
+          <mxGeometry as="geometry" y="70" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_a3" parent="VentanaPrincipal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- vistas: Dict&amp;lt;String, VistaBase&amp;gt;" vertex="1">
+          <mxGeometry as="geometry" y="92" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_s" parent="VentanaPrincipal" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="114" width="320" height="8" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_m0" parent="VentanaPrincipal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrar(clave: String): void" vertex="1">
+          <mxGeometry as="geometry" y="122" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_m1" parent="VentanaPrincipal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ refrescar(): void" vertex="1">
+          <mxGeometry as="geometry" y="144" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_m2" parent="VentanaPrincipal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarMensaje(texto): void" vertex="1">
+          <mxGeometry as="geometry" y="166" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VentanaPrincipal_m3" parent="VentanaPrincipal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarError(texto): void" vertex="1">
+          <mxGeometry as="geometry" y="188" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaSesiones" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="VistaSesiones" vertex="1">
+          <mxGeometry as="geometry" x="-440" y="2420" width="320" height="188" />
+        </mxCell>
+        <mxCell id="VistaSesiones_a0" parent="VistaSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- estado: Combobox (filtro)" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaSesiones_s" parent="VistaSesiones" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="8" />
+        </mxCell>
+        <mxCell id="VistaSesiones_m0" parent="VistaSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# crearPresentador(): PresentadorSesiones" vertex="1">
+          <mxGeometry as="geometry" y="56" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaSesiones_m1" parent="VistaSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ actualizar(): void" vertex="1">
+          <mxGeometry as="geometry" y="78" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaSesiones_m2" parent="VistaSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- nueva(): void" vertex="1">
+          <mxGeometry as="geometry" y="100" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaSesiones_m3" parent="VistaSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- aprobar(): void" vertex="1">
+          <mxGeometry as="geometry" y="122" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaSesiones_m4" parent="VistaSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- rechazar(): void" vertex="1">
+          <mxGeometry as="geometry" y="144" width="320" height="22" />
+        </mxCell>
+        <mxCell id="VistaSesiones_m5" parent="VistaSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- duplicar(): void" vertex="1">
+          <mxGeometry as="geometry" y="166" width="320" height="22" />
+        </mxCell>
+        <mxCell id="mvp_nota_vistas" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=16;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fillColor=#FFFFFF;strokeColor=#6C8EBF;" value="&lt;b&gt;Las otras pantallas siguen la misma forma&lt;/b&gt; (una vista + su presentador):&lt;br&gt;• heredan de &lt;i&gt;VistaConTabla&lt;/i&gt;: VistaDocentes, VistaAulas, VistaAsignaturas, VistaPeriodos, VistaUsuarios&lt;br&gt;• heredan de &lt;i&gt;VistaBase&lt;/i&gt;: VistaInicio (IVistaInicio), VistaHorario (IVistaHorario), VistaReportes (IVistaReportes), VistaEstadisticas (IVistaEstadisticas)" vertex="1">
+          <mxGeometry as="geometry" x="-80" y="2420" width="680" height="112" />
+        </mxCell>
+        <mxCell id="Menu" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="MenuConsola" vertex="1">
+          <mxGeometry as="geometry" x="640" y="2160" width="320" height="232" />
+        </mxCell>
+        <mxCell id="Menu_a0" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- sesiones: PresentadorSesiones" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="Menu_a1" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- docentes / aulas / asignaturas / periodos: Presentador…" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="33" />
+        </mxCell>
+        <mxCell id="Menu_a2" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- reportes: PresentadorReportes" vertex="1">
+          <mxGeometry as="geometry" y="81" width="320" height="22" />
+        </mxCell>
+        <mxCell id="Menu_a3" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- carpetaReportes: Path" vertex="1">
+          <mxGeometry as="geometry" y="103" width="320" height="22" />
+        </mxCell>
+        <mxCell id="Menu_s" parent="Menu" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="125" width="320" height="8" />
+        </mxCell>
+        <mxCell id="Menu_m0" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ ejecutar(): void" vertex="1">
+          <mxGeometry as="geometry" y="133" width="320" height="22" />
+        </mxCell>
+        <mxCell id="Menu_m1" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarFilas(filas: List&amp;lt;Fila&amp;gt;): void" vertex="1">
+          <mxGeometry as="geometry" y="155" width="320" height="22" />
+        </mxCell>
+        <mxCell id="Menu_m2" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarReporte(texto): void" vertex="1">
+          <mxGeometry as="geometry" y="177" width="320" height="22" />
+        </mxCell>
+        <mxCell id="Menu_m3" parent="Menu" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ mostrarMensaje / mostrarError / avisar / confirmar / elegir / pedirTexto" vertex="1">
+          <mxGeometry as="geometry" y="199" width="320" height="33" />
+        </mxCell>
+        <mxCell id="PresentadorBase" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorBase" vertex="1">
+          <mxGeometry as="geometry" x="1360" y="1960" width="320" height="199" />
+        </mxCell>
+        <mxCell id="PresentadorBase_a0" parent="PresentadorBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# vista: IVista" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorBase_a1" parent="PresentadorBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# sistema: SistemaAcademico" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorBase_a2" parent="PresentadorBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# guardar: Callable" vertex="1">
+          <mxGeometry as="geometry" y="70" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorBase_a3" parent="PresentadorBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# alCambiar: Callable" vertex="1">
+          <mxGeometry as="geometry" y="92" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorBase_a4" parent="PresentadorBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# cuenta: Cuenta" vertex="1">
+          <mxGeometry as="geometry" y="114" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorBase_s" parent="PresentadorBase" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="136" width="320" height="8" />
+        </mxCell>
+        <mxCell id="PresentadorBase_m0" parent="PresentadorBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# ejecutar(accion, mensajeOk, cambiaDatos): (bool, Object)" vertex="1">
+          <mxGeometry as="geometry" y="144" width="320" height="33" />
+        </mxCell>
+        <mxCell id="PresentadorBase_m1" parent="PresentadorBase" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="# elegirCoordinador(): int" vertex="1">
+          <mxGeometry as="geometry" y="177" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorSesiones" vertex="1">
+          <mxGeometry as="geometry" x="1000" y="2250" width="320" height="235" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m0" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(filtro: String): void" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m1" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargarPendientes(): void" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m2" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargarDeDocente(id: int): bool" vertex="1">
+          <mxGeometry as="geometry" y="70" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m3" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ faltanDatos(): bool" vertex="1">
+          <mxGeometry as="geometry" y="92" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m4" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ opcionesFormulario(): Dict" vertex="1">
+          <mxGeometry as="geometry" y="114" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m5" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ crear(dia, inicio, fin, cupo, asignatura, docente, aula): bool" vertex="1">
+          <mxGeometry as="geometry" y="136" width="320" height="33" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m6" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ aprobar(idSesion: int): bool" vertex="1">
+          <mxGeometry as="geometry" y="169" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m7" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ rechazar(idSesion: int): bool" vertex="1">
+          <mxGeometry as="geometry" y="191" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorSesiones_m8" parent="PresentadorSesiones" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ duplicar(idSesion, dia, inicio, fin): bool" vertex="1">
+          <mxGeometry as="geometry" y="213" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorReportes" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorReportes" vertex="1">
+          <mxGeometry as="geometry" x="1360" y="2250" width="320" height="144" />
+        </mxCell>
+        <mxCell id="PresentadorReportes_a0" parent="PresentadorReportes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- reporte: Reporte" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorReportes_s" parent="PresentadorReportes" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="8" />
+        </mxCell>
+        <mxCell id="PresentadorReportes_m0" parent="PresentadorReportes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(periodoActual: String): void" vertex="1">
+          <mxGeometry as="geometry" y="56" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorReportes_m1" parent="PresentadorReportes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ generar(tipo: int, periodo: String): bool" vertex="1">
+          <mxGeometry as="geometry" y="78" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorReportes_m2" parent="PresentadorReportes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ nombreArchivo(): String" vertex="1">
+          <mxGeometry as="geometry" y="100" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorReportes_m3" parent="PresentadorReportes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ exportarCsv(ruta: Path): bool" vertex="1">
+          <mxGeometry as="geometry" y="122" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorHorario" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorHorario" vertex="1">
+          <mxGeometry as="geometry" x="1720" y="2250" width="320" height="92" />
+        </mxCell>
+        <mxCell id="PresentadorHorario_m0" parent="PresentadorHorario" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(docente: String, periodo: String): void" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="33" />
+        </mxCell>
+        <mxCell id="PresentadorHorario_m1" parent="PresentadorHorario" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ filtrar(docente: String, periodo: String): void" vertex="1">
+          <mxGeometry as="geometry" y="59" width="320" height="33" />
+        </mxCell>
+        <mxCell id="PresentadorDocentes" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorDocentes" vertex="1">
+          <mxGeometry as="geometry" x="640" y="2560" width="320" height="92" />
+        </mxCell>
+        <mxCell id="PresentadorDocentes_m0" parent="PresentadorDocentes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(): void" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorDocentes_m1" parent="PresentadorDocentes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ registrar(datos del docente): bool" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorDocentes_m2" parent="PresentadorDocentes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ designarCoordinador(id, carrera): bool" vertex="1">
+          <mxGeometry as="geometry" y="70" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorAulas" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorAulas" vertex="1">
+          <mxGeometry as="geometry" x="1000" y="2560" width="320" height="114" />
+        </mxCell>
+        <mxCell id="PresentadorAulas_m0" parent="PresentadorAulas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(): void" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorAulas_m1" parent="PresentadorAulas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ opcionesClasificacion(): List" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorAulas_m2" parent="PresentadorAulas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ registrar(datos del aula): bool" vertex="1">
+          <mxGeometry as="geometry" y="70" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorAulas_m3" parent="PresentadorAulas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ alternarDisponibilidad(codigo: String): bool" vertex="1">
+          <mxGeometry as="geometry" y="92" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorAsignaturas" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorAsignaturas" vertex="1">
+          <mxGeometry as="geometry" x="1360" y="2560" width="320" height="70" />
+        </mxCell>
+        <mxCell id="PresentadorAsignaturas_m0" parent="PresentadorAsignaturas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(): void" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorAsignaturas_m1" parent="PresentadorAsignaturas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ registrar(datos de la asignatura): bool" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorPeriodos" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorPeriodos" vertex="1">
+          <mxGeometry as="geometry" x="1720" y="2560" width="320" height="92" />
+        </mxCell>
+        <mxCell id="PresentadorPeriodos_m0" parent="PresentadorPeriodos" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(): void" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorPeriodos_m1" parent="PresentadorPeriodos" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ crear(nombre, inicio, fin): bool" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorPeriodos_m2" parent="PresentadorPeriodos" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cerrarActivo(): bool" vertex="1">
+          <mxGeometry as="geometry" y="70" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorUsuarios" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorUsuarios" vertex="1">
+          <mxGeometry as="geometry" x="640" y="2730" width="320" height="155" />
+        </mxCell>
+        <mxCell id="PresentadorUsuarios_a0" parent="PresentadorUsuarios" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- autenticador: Autenticador" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorUsuarios_s" parent="PresentadorUsuarios" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="8" />
+        </mxCell>
+        <mxCell id="PresentadorUsuarios_m0" parent="PresentadorUsuarios" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(): void" vertex="1">
+          <mxGeometry as="geometry" y="56" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorUsuarios_m1" parent="PresentadorUsuarios" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ crearCuentaDocente(id, clave, repetir): bool" vertex="1">
+          <mxGeometry as="geometry" y="78" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorUsuarios_m2" parent="PresentadorUsuarios" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ restablecerClave(usuario, clave, repetir): bool" vertex="1">
+          <mxGeometry as="geometry" y="100" width="320" height="33" />
+        </mxCell>
+        <mxCell id="PresentadorUsuarios_m3" parent="PresentadorUsuarios" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ eliminarCuenta(usuario): bool" vertex="1">
+          <mxGeometry as="geometry" y="133" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorInicio" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorInicio" vertex="1">
+          <mxGeometry as="geometry" x="1000" y="2760" width="320" height="48" />
+        </mxCell>
+        <mxCell id="PresentadorInicio_m0" parent="PresentadorInicio" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(): void" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorEstadisticas" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorEstadisticas" vertex="1">
+          <mxGeometry as="geometry" x="1360" y="2760" width="320" height="48" />
+        </mxCell>
+        <mxCell id="PresentadorEstadisticas_m0" parent="PresentadorEstadisticas" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cargar(periodoActual: String): void" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorMiClave" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="PresentadorMiClave" vertex="1">
+          <mxGeometry as="geometry" x="1720" y="2730" width="320" height="122" />
+        </mxCell>
+        <mxCell id="PresentadorMiClave_a0" parent="PresentadorMiClave" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- vista: IVista" vertex="1">
+          <mxGeometry as="geometry" y="26" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorMiClave_a1" parent="PresentadorMiClave" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- autenticador: Autenticador" vertex="1">
+          <mxGeometry as="geometry" y="48" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorMiClave_a2" parent="PresentadorMiClave" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="- cuenta: Cuenta" vertex="1">
+          <mxGeometry as="geometry" y="70" width="320" height="22" />
+        </mxCell>
+        <mxCell id="PresentadorMiClave_s" parent="PresentadorMiClave" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry as="geometry" y="92" width="320" height="8" />
+        </mxCell>
+        <mxCell id="PresentadorMiClave_m0" parent="PresentadorMiClave" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ cambiar(actual, nueva, repetir): bool" vertex="1">
+          <mxGeometry as="geometry" y="100" width="320" height="22" />
+        </mxCell>
+        <mxCell id="mvp_e1" edge="1" parent="1" source="IVistaDialogos" target="IVista" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e2" edge="1" parent="1" source="IVistaInicio" target="IVista" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e3" edge="1" parent="1" source="IVistaEstadisticas" target="IVista" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e4" edge="1" parent="1" source="IVistaTabla" target="IVistaDialogos" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e5" edge="1" parent="1" source="IVistaHorario" target="IVistaDialogos" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e6" edge="1" parent="1" source="IVistaReportes" target="IVistaDialogos" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e7" edge="1" parent="1" source="VistaConTabla" target="VistaBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e8" edge="1" parent="1" source="VistaSesiones" target="VistaConTabla" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e9" edge="1" parent="1" source="VistaBase" target="IVistaDialogos" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e10" edge="1" parent="1" source="VistaConTabla" target="IVistaTabla" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e11" edge="1" parent="1" source="Menu" target="IVistaTabla" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e12" edge="1" parent="1" source="Menu" target="IVistaReportes" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e13" edge="1" parent="1" source="VentanaPrincipal" target="IVista" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e14" edge="1" parent="1" source="PresentadorSesiones" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e15" edge="1" parent="1" source="PresentadorReportes" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e16" edge="1" parent="1" source="PresentadorHorario" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e17" edge="1" parent="1" source="PresentadorDocentes" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e18" edge="1" parent="1" source="PresentadorAulas" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e19" edge="1" parent="1" source="PresentadorAsignaturas" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e20" edge="1" parent="1" source="PresentadorPeriodos" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e21" edge="1" parent="1" source="PresentadorUsuarios" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e22" edge="1" parent="1" source="PresentadorInicio" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e23" edge="1" parent="1" source="PresentadorEstadisticas" target="PresentadorBase" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e24" edge="1" parent="1" source="VistaBase" target="PresentadorBase" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="presentador 1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e25" edge="1" parent="1" source="PresentadorBase" target="IVista" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="vista 1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e26" edge="1" parent="1" source="PresentadorBase" target="Sistema" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="sistema (Modelo) 1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e27" edge="1" parent="1" source="VistaSesiones" target="PresentadorSesiones" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e28" edge="1" parent="1" source="Menu" target="PresentadorSesiones" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="usa 6 presentadores">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e29" edge="1" parent="1" source="VentanaPrincipal" target="VistaBase" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="vistas 1..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e30" edge="1" parent="1" source="VentanaPrincipal" target="PresentadorMiClave" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;dashed=1;edgeStyle=orthogonalEdgeStyle;" value="crea">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvp_e31" edge="1" parent="1" source="PresentadorMiClave" target="IVista" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="vista 1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
