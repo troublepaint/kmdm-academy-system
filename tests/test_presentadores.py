@@ -151,6 +151,25 @@ class PruebasHorario(unittest.TestCase):
         self.assertEqual(vista.bloques, [])
 
 
+class PruebasSobrecarga(unittest.TestCase):
+    """[SOBRECARGA] Operadores definidos en el modelo."""
+
+    def test_operador_menor_ordena_sesiones(self):
+        s, ana = sistema_con_datos()
+        p = PresentadorSesiones(VistaFalsa(), s)
+        p.crear(DiaSemana.MARTES, time(7), time(9), 25, "POO", ana.id, "A-101")
+        p.crear(DiaSemana.LUNES, time(10), time(12), 25, "POO", ana.id, "A-101")
+        martes, lunes = s.sesiones
+        self.assertTrue(lunes < martes)                        # usa __lt__
+        self.assertEqual(sorted([martes, lunes]), [lunes, martes])
+
+    def test_operador_in_en_periodo(self):
+        s, _ = sistema_con_datos()
+        periodo = s.periodo_activo()
+        self.assertIn(date(2026, 6, 15), periodo)              # usa __contains__
+        self.assertNotIn(date(2027, 1, 1), periodo)
+
+
 class PruebasFuncionesComunes(unittest.TestCase):
     def test_validar_repeticion(self):
         validar_repeticion("abc123", "abc123")

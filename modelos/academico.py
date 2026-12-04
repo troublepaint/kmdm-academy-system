@@ -62,13 +62,15 @@ class Asignatura:
         return self._horas_practica > 0
 
     def __str__(self) -> str:
-        # Define cómo se ve el objeto al imprimirlo: "POO - Programación OO".
+        # [SOBRECARGA] de str(): cómo se ve el objeto al imprimirlo: "POO - Programación OO".
         return f"{self._codigo} - {self._nombre}"
 
 
 class Periodo:
     """Un período académico (por ejemplo, 2026-2) con fecha de inicio y fin."""
 
+    # [SOBRECARGA] por parámetro opcional: Periodo(1, "2026-2", ini, fin) crea un período
+    # activo; Periodo(1, "2026-1", ini, fin, activo=False) uno cerrado (al cargar el JSON).
     def __init__(self, id_periodo: int, nombre: str, fecha_inicio: date,
                  fecha_fin: date, activo: bool = True):
         nombre = texto_obligatorio(nombre, "El nombre del período no puede estar vacío")
@@ -104,6 +106,11 @@ class Periodo:
         """¿La fecha f cae dentro del período?"""
         return self._fecha_inicio <= f <= self._fecha_fin
 
+    def __contains__(self, f: date) -> bool:
+        """[SOBRECARGA] del operador  in : permite escribir  fecha in periodo
+        (se lee más natural que periodo.contiene_fecha(fecha))."""
+        return self.contiene_fecha(f)
+
     def esta_vigente(self) -> bool:
         """Vigente = está activo Y hoy cae dentro de sus fechas."""
         return self._activo and self.contiene_fecha(date.today())
@@ -112,7 +119,7 @@ class Periodo:
         """Marca el período como cerrado (ya no admite sesiones nuevas)."""
         self._activo = False
 
-    def __str__(self) -> str:
+    def __str__(self) -> str:   # [SOBRECARGA] de str()
         return self._nombre
 
 

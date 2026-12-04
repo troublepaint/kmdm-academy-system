@@ -7,7 +7,6 @@ Ronquillo Cruzatte Kerly Belén
 Moreno Navarrete Marco Antonio
 Chávez Merchán Mariuxi Magdalena
 Muñoz Vásquez Dahiana
-Bravo Rosado Yosvell Antonio
 
 Gestor de horarios de clases en Python (POO), con menú de consola y guardado en JSON.
 
@@ -31,7 +30,7 @@ Gestor de horarios de clases en Python (POO), con menú de consola y guardado en
       base.py                interfaces de vista (IVista, IVistaDialogos, IVistaTabla) y PresentadorBase
       comun.py               funciones compartidas (antes estaban repetidas)
       sesiones.py  registros.py  paneles.py  reportes.py  cuentas.py
-    tests/                   [MVP] test_presentadores.py: 13 pruebas con una vista falsa
+    tests/                   [MVP] test_presentadores.py: 15 pruebas con una vista falsa
     demo.py                  demostración de integración (original)
     demo_solid_patrones.py   [NUEVO] demostración de SOLID, patrones y Unidad 2
     modelos/                 clases del diagrama UML
@@ -68,6 +67,8 @@ Gestor de horarios de clases en Python (POO), con menú de consola y guardado en
   presentador conoce a la vista solo por su **interfaz** (`IVistaTabla`, `IVistaHorario`...).
 * El **mismo presentador** sirve a la ventana y a la consola, y se prueba con una vista falsa
   (`tests/test_presentadores.py`).
+* Diagrama de clases: `docs/Practica_con_Administrador_v4.drawio` tiene una sección nueva
+  "Capa de presentación — patrón MVP" (debajo del modelo) con las interfaces de vista, las vistas y los presentadores.
 
 | Pantalla | Vista (tkinter) | Presentador | También lo usa la consola |
 |---|---|---|---|
@@ -137,6 +138,7 @@ lo agregado en esta entrega.
 | `[U2-HERENCIA]` | Herencia | `Usuario → Docente → CoordinadorAcademico`, `Usuario → Administrador`, `Reporte → ReporteHorario / ReporteCargaDocente`, `Almacenamiento` (herencia múltiple de interfaces) |
 | `[U2-POLIMORFISMO-ABSTRACTAS]` | Polimorfismo con clases abstractas | `Usuario.get_rol()`, `Reporte` (`_encabezados`, `_obtener_filas`), `CreadorUsuario.crear_usuario()`; `PresentadorReportes` trabaja con cualquier `Reporte` |
 | `[U2-POLIMORFISMO-INTERFACES]` | Polimorfismo con interfaces | `Exportador`, `ReglaSesion`, `ConstructorSesion`, `Almacenamiento*`, interfaces de vista `IVista*` (clases ABC con solo métodos abstractos) |
+| `[SOBRECARGA]` | Sobrecarga (Python no tiene sobrecarga clásica como Java) | De **operadores**: `SesionClase.__lt__` (`<`, lo usa `sorted()` en `ordenar_por_horario`), `Periodo.__contains__` (`fecha in periodo`) y `__str__` en 5 clases. Por **parámetros opcionales**: `SesionClase.clonar()`, `SistemaAcademico.duplicar_sesion()`, `Periodo(..., activo=True)` |
 | `[U2-INYECCIÓN-DEPENDENCIAS]` | Inyección de dependencias | `SistemaAcademico(reglas, constructor_sesion)`, `AlmacenJSON(fabrica_sistema)`, `MenuConsola(sistema, almacen)`, `Reporte(exportadores)`, `PresentadorX(vista, sistema, guardar, al_cambiar)`; `main.py` es la raíz de composición |
 | `[PATRÓN: Singleton]` | Creacional | `ConfiguracionSistema` (usada por `ReglaHorarioAtencion`) |
 | `[PATRÓN: Factory Method]` | Creacional | `fabrica_usuarios.py`; reemplaza el if/else de `AlmacenJSON` y crea docentes en `SistemaAcademico.registrar_docente` |

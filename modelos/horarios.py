@@ -9,6 +9,10 @@ Qué se aplicó aquí:
   [SOLID-S]             la sesión conoce SUS reglas (solapes, cupo, estados); las reglas
                         que dependen de TODAS las sesiones están en servicios/reglas.py.
   [PATRÓN: State]       (simple) _TRANSICIONES limita a qué estado se puede pasar.
+  [SOBRECARGA]          [NUEVO] Python no permite dos métodos con el mismo nombre y distintos
+                        parámetros (como Java). Se aplica de dos formas:
+                        1) sobrecarga de OPERADORES: __lt__ (operador <) y __str__ (str/print);
+                        2) parámetros OPCIONALES: clonar() se puede llamar de varias maneras.
 """
 from __future__ import annotations
 
@@ -160,6 +164,11 @@ class SesionClase:
                periodo: Optional[Periodo] = None) -> SesionClase:
         """[NUEVO] [PATRÓN: Prototype] Devuelve una COPIA con los cambios indicados.
 
+        [SOBRECARGA] por parámetros opcionales: el mismo método sirve para varios casos.
+            s.clonar(9)                                   copia exacta (mismo día y horas)
+            s.clonar(9, dia=DiaSemana.MARTES)             otro día
+            s.clonar(9, dia=..., hora_inicio=..., hora_fin=...)   otro día y otras horas
+
         Problema que resuelve: una misma clase se repite varios días y en cada
         período nuevo; crear cada una desde cero obliga a repetir los 9 datos.
         La propia sesión sabe clonarse (puede leer sus atributos privados).
@@ -207,8 +216,20 @@ class SesionClase:
             self._motivo_rechazo = None
             self._coordinador = None
 
+    # ---- [SOBRECARGA] de operadores ----
+    def __lt__(self, otra: SesionClase) -> bool:
+        """[SOBRECARGA] del operador <  ("va antes que").
+
+        Una sesión va antes que otra si su día es anterior o, el mismo día, si empieza
+        más temprano. Gracias a esto  sorted(sesiones)  ordena el horario sin indicar
+        ningún criterio (Python usa < para comparar). Lo usa ordenar_por_horario().
+        """
+        if not isinstance(otra, SesionClase):
+            return NotImplemented          # comparar con otra cosa no tiene sentido
+        return (self._dia.value, self._hora_inicio) < (otra.dia.value, otra.hora_inicio)
+
     def __str__(self) -> str:
-        # Texto que se muestra al imprimir la sesión.
+        # [SOBRECARGA] de str(): define el texto que se muestra al imprimir la sesión.
         return (f"{self._dia.name} {self._hora_inicio:%H:%M}-{self._hora_fin:%H:%M} | "
                 f"{self._asignatura.codigo} | {self._docente.get_nombre_completo()} | "
                 f"{self._aula.codigo} | {self._estado.name}")
@@ -221,8 +242,9 @@ class SesionClase:
 # Ahora hay UNA sola versión: si cambia el criterio, se cambia solo aquí.
 # (minutos_del_dia está escrita más abajo; SesionClase la usa al ejecutarse, no al definirse.)
 def ordenar_por_horario(sesiones) -> list[SesionClase]:
-    """Devuelve las sesiones ordenadas por día de la semana y hora de inicio."""
-    return sorted(sesiones, key=lambda s: (s.dia.value, s.hora_inicio))
+    """Devuelve las sesiones ordenadas por día de la semana y hora de inicio.
+    [SOBRECARGA] sorted() compara con el operador <, que SesionClase define en __lt__."""
+    return sorted(sesiones)
 
 
 def minutos_del_dia(hora: time) -> int:
